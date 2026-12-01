@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly Task Board</title>
+<style>
+body{font-family:Arial;background:#eff6ff;padding:25px}
+main{max-width:500px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,select,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#1d4ed8;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#dbeafe;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Weekly Task Board</h1>
+<input id="task" placeholder="Task description">
+<select id="day">
+<option>Monday</option>
+<option>Tuesday</option>
+<option>Wednesday</option>
+<option>Thursday</option>
+<option>Friday</option>
+<option>Saturday</option>
+<option>Sunday</option>
+</select>
+<button id="add">Add Task</button>
+<ul id="list"></ul>
+</main>
+<script>
+const task=document.getElementById("task");
+const day=document.getElementById("day");
+const list=document.getElementById("list");
+let tasks=JSON.parse(localStorage.getItem("weeklyTasks")||"[]");
+
+function save(){
+localStorage.setItem("weeklyTasks",JSON.stringify(tasks));
+render();
+}
+function render(){
+list.innerHTML="";
+tasks.forEach((item,index)=>{
+const li=document.createElement("li");
+const label=document.createElement("label");
+const cb=document.createElement("input");
+cb.type="checkbox";
+cb.checked=item.done;
+cb.onchange=()=>{
+tasks[index].done=cb.checked;
+save();
+};
+label.append(cb,document.createTextNode(" "+item.day+": "+item.name));
+const del=document.createElement("button");
+del.textContent="Remove";
+del.onclick=()=>{
+tasks.splice(index,1);
+save();
+};
+li.append(label,del);
+list.append(li);
+});
+}
+document.getElementById("add").onclick=()=>{
+const value=task.value.trim();
+if(!value)return;
+tasks.push({name:value,day:day.value,done:false});
+task.value="";
+save();
+};
+render();
+</script>
+</main>
+</body>
+</html>
