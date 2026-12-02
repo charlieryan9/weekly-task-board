@@ -1,1 +1,12 @@
-# weekly-task-board
+# Weekly Task Board
+
+A simple application for organizing weekly tasks.
+
+## Features
+- Add weekly tasks
+- Update task details
+- Mark tasks as completed
+- Organize weekly activities
+
+## Purpose
+To help users manage weekly responsibilities.
