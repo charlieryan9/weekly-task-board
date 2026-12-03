@@ -10,3 +10,5 @@ A simple application for organizing weekly tasks.
 
 ## Purpose
 To help users manage weekly responsibilities.
+## Usage
+Add your weekly responsibilities and update each task as you complete it.
