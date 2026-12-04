@@ -12,3 +12,5 @@ A simple application for organizing weekly tasks.
 To help users manage weekly responsibilities.
 ## Usage
 Add your weekly responsibilities and update each task as you complete it.
+## Example
+Organize three important tasks for the upcoming week.
