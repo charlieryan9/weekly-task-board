@@ -14,3 +14,5 @@ To help users manage weekly responsibilities.
 Add your weekly responsibilities and update each task as you complete it.
 ## Example
 Organize three important tasks for the upcoming week.
+## Project Goals
+Improve the organization of weekly responsibilities.
