@@ -16,3 +16,6 @@ Add your weekly responsibilities and update each task as you complete it.
 Organize three important tasks for the upcoming week.
 ## Project Goals
 Improve the organization of weekly responsibilities.
+## Key Benefits
+- Better weekly organization
+- Clear task tracking
