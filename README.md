@@ -19,3 +19,5 @@ Improve the organization of weekly responsibilities.
 ## Key Benefits
 - Better weekly organization
 - Clear task tracking
+## Future Improvements
+- Add task deadline options.
