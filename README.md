@@ -21,3 +21,5 @@ Improve the organization of weekly responsibilities.
 - Clear task tracking
 ## Future Improvements
 - Add task deadline options.
+## Usage Tips
+Review unfinished tasks at the end of each week.
