@@ -23,3 +23,5 @@ Improve the organization of weekly responsibilities.
 - Add task deadline options.
 ## Usage Tips
 Review unfinished tasks at the end of each week.
+## Testing Checklist
+- [ ] Check final prices after applying discounts.
